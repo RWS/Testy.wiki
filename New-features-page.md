@@ -2,8 +2,10 @@
 
 - I would like to create custom metodhs for building xpaths like this:
 
-`public <T extends WebLocatorRap> T getFollowingSibling() {`
-    `return (T) new WebLocatorRap(this).setElPath("/following-sibling::*");`
-  `}`
+```java
+public <T extends WebLocatorRap> T getFollowingSibling() {
+    return (T) new WebLocatorRap(this).setElPath("/following-sibling::*");
+}
+```
 
 in order to modify the xpath of myWebLocator. Now the new xpath is not added to the path of myWebLocator.
