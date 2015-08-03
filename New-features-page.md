@@ -1,0 +1,1 @@
+-There should be some **documentation** with examples on how Searchtypes work. e.g. When you use both _SearchType.DEEP_CHILD_NODE_OR_SELF, SearchType.EQUALS_ what is the resulted xpath.
