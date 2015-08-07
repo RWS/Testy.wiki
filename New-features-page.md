@@ -11,3 +11,4 @@ public <T extends WebLocatorRap> T getFollowingSibling() {
 in order to modify the xpath of myWebLocator. Now the new xpath is not added to the path of myWebLocator.
 
 * sendKeys method should return a boolean (so when it fails the tests will fail faster)
+* the properties should be read in a specific order system, properties files and default. Currently the properties are no read from System. This might be usefull when you want to run pass properties directly from command line.
